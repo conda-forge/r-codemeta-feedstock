@@ -3,7 +3,7 @@
 
 package:
   name: r-codemeta
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2a847777515db7857a716b637f8a24bb25b0f41e8c3920de2d6acfc77cb9915d
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
